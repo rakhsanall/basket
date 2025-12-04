@@ -1,0 +1,15 @@
+.favoritesSection{
+    .container{
+        display: flex;
+    }
+    display: flex;
+    .favorites{
+        display: flex;
+        flex-wrap: wrap;
+        gap:20px;
+        padding: 70px 0;
+        img{
+            width: 200px;
+        }
+    }
+}

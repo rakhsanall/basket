@@ -1,0 +1,145 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.searchBar{
+    padding: 50px 0;
+    input{
+        height: 40px;
+        width: 60%;
+    }
+    button{
+        height: 40px;
+        width: 50px;
+    }
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .container{
+         align-items: center;
+    justify-content: center;
+    }
+}
+header {
+    box-shadow: 1px 1px 10px 1px grey;
+  nav {
+    ul {
+      gap: 30px;
+    }
+    li {
+      list-style: none;
+    }
+  }
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: antiquewhite;
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.container {
+  width: 70%;
+  margin: 0 auto;
+}
+.row {
+  display: flex;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+}
+.cards {
+  button{
+    margin-top: 3px;
+    height: 30px;
+    background-color: rgb(187, 130, 39);
+    border-radius: 10px;
+    color:white;
+  }
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+
+  border-radius: 10px;
+  align-items: center;
+  .text {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+    justify-content: space-between;
+    height: 50%;
+    width: 100%;
+  }
+  img {
+    height: 50%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    width: 100%;
+    height: 220px;
+  }
+  width: 300px;
+  height: 400px;
+  background-color: rgb(218, 195, 179);
+  box-shadow: 1px 1px 10px 1px;
+}
+.basketItems{
+    .container{
+        padding-top: 40px;
+        justify-content: space-between;
+    }
+}
+.basket {
+  button{
+    cursor: pointer;
+    background-color: red;
+    padding: 6px 8px;
+    border: none;
+    color:white;
+    border-radius: 5px;
+  }
+  img {
+    width: 70px;
+  }
+}
+.basketContainer{
+    width: 64%;
+
+}
+.rightSide {
+    height: 500px;
+    padding: 30px;
+  width: 30%;
+  background-color: #f3a71a;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  margin-top: 20px;
+  background: #fff;
+  overflow: hidden;
+}
+
+table th {
+  background-color: #f3a71a;
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-size: 16px;
+}
+
+table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
